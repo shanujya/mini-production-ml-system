@@ -1,0 +1,23 @@
+{
+  "api": {
+    "n_requests": 300,
+    "n_ok": 300,
+    "p50_ms": 87.96812349987704,
+    "p95_ms": 122.33065535006065,
+    "p99_ms": 158.63264854017413,
+    "mean_ms": 87.19565862668333,
+    "malformed_status": 422,
+    "extra_field_status": 422,
+    "health": {
+      "status": "ok",
+      "model_loaded": true,
+      "threshold": 0.6599999999999999
+    }
+  },
+  "batch": {
+    "n_records": 400,
+    "seconds": 0.10636201499983144,
+    "records_per_sec": 3760.741087883996,
+    "n_predictions": 400
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "api_robustness": {
+    "missing_many_fields": {
+      "status": 200,
+      "body": {
+        "customerID": "miss-1",
+        "churn_probability": 0.75,
+        "churn_prediction": 1,
+        "decision_threshold": 0.6599999999999999,
+        "model_used": "heuristic_fallback",
+        "fallback_reason": "boolean value of NA is ambiguous"
+      }
+    },
+    "extreme_outlier": {
+      "status": 200,
+      "body": {
+        "customerID": "out-1",
+        "churn_probability": 0.28765970166764043,
+        "churn_prediction": 0,
+        "decision_threshold": 0.6599999999999999,
+        "model_used": "lightgbm",
+        "fallback_reason": null
+      }
+    },
+    "unobserved_category": {
+      "status": 200,
+      "body": {
+        "customerID": "unk-1",
+        "churn_probability": 0.2165842885812879,
+        "churn_prediction": 0,
+        "decision_threshold": 0.6599999999999999,
+        "model_used": "lightgbm",
+        "fallback_reason": null
+      }
+    }
+  },
+  "drift_test_as_is": {
+    "alerts": [],
+    "tenure_psi": 0.010432337815438867,
+    "monthly_psi": 0.021807443861859968
+  },
+  "drift_shifted": {
+    "alerts": [
+      "tenure",
+      "MonthlyCharges"
+    ],
+    "tenure_psi": 7.329553074881072,
+    "monthly_psi": 4.645924660177038,
+    "retrain": true
+  }
+}
