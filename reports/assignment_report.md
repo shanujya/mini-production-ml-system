@@ -1,6 +1,6 @@
 <div class="titleblock">
 
-**BITS Pilani — Work Integrated Learning Programmes (WILP)**
+**BITS Pilani Digital — M.Sc. Programme**
 
 # Design and Build a Mini Production ML System
 

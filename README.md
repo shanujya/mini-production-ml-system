@@ -1,6 +1,6 @@
 # Mini production ML system — Telco customer churn
 
-BITS Pilani WILP, ML Model Engineering, Graded Assignment 1.
+BITS Pilani Digital — M.Sc. programme, ML Model Engineering, Graded Assignment 1.
 
 End-to-end churn scoring: leak-free preprocessing, LightGBM with class-weighted loss, FastAPI + batch CLI, latency/throughput profiling, and PSI/KS drift helpers.
 
